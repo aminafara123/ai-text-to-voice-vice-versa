@@ -1,0 +1,16 @@
+{
+  "name": "voice-call-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal Twilio voice bridge with speech-to-text and text-to-speech via Twilio Gather/Say.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "twilio": "^4.22.0"
+  }
+}
